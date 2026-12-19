@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCQ Learning Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MCQ Learning Portal</h1>
+        <p>Practice • Learn • Succeed</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to MCQ Learning Portal</h2>
+            <p>Prepare for your exams with thousands of MCQ questions.</p>
+        </section>
+
+        
+    </main>
+
+    <!-- MCQ Test Section -->
+    <section class="test-section" id="testSection">
+
+        <h2>Online MCQ Test</h2>
+
+        <div id="testInfo">
+
+            <p>तुमची टेस्ट निवडा</p>
+
+            <div class="test-cards">
+
+                <div class="test-card">
+                    <h3>Quick Test</h3>
+                    <p>30 Questions</p>
+                    <button class="test-size-btn" data-count="30">
+                        Start Test
+                    </button>
+                </div>
+
+                <div class="test-card">
+                    <h3>Practice Test</h3>
+                    <p>50 Questions</p>
+                    <button class="test-size-btn" data-count="50">
+                        Start Test
+                    </button>
+                </div>
+
+                <div class="test-card">
+                    <h3>Mock Test</h3>
+                    <p>100 Questions</p>
+                    <button class="test-size-btn" data-count="100">
+                        Start Test
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="quizBox" style="display:none;">
+
+            <div id="timer">
+              ⏱️ Time Left: <span id="timerDisplay">60:00</span>
+            </div> 
+
+            <h3 id="questionNumber"></h3>
+
+            <p id="questionText"></p>
+
+            <div id="optionsList"></div>
+
+            <div class="quiz-buttons">
+                <button id="previousBtn">Previous</button>
+                <button id="nextBtn">Next</button>
+                <button id="submitBtn">Submit Test</button>
+            </div>
+
+        </div>
+
+        <div id="resultBox" style="display:none;">
+            <h2>Test Result</h2>
+            <div id="resultDetails"></div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 MCQ Learning Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

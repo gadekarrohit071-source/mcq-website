@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    margin: 25px;
+    border-radius: 12px;
+}
+
+.welcome h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.subjects {
+    padding: 30px;
+    text-align: center;
+}
+
+.subjects h2 {
+    margin-bottom: 25px;
+    color: #172554;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+.subject-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subject-btn:hover {
+    background: #172554;
+    transform: translateY(-3px);
+}
+.chapters {
+    background: white;
+    margin: 25px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.chapters h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.chapters h3 {
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+#chapterList {
+    margin-top: 20px;
+}
+/* MCQ Test Design */
+
+.test-section {
+    background: white;
+    margin: 25px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.test-section h2 {
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+#questionText {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+#optionsList {
+    max-width: 600px;
+    margin: auto;
+}
+
+.option-label {
+    display: block;
+    background: #f1f5f9;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.option-label:hover {
+    background: #dbeafe;
+}
+
+.option-label input {
+    margin-right: 12px;
+}
+
+.quiz-buttons {
+    margin-top: 25px;
+}
+
+.quiz-buttons button,
+#startTestBtn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.quiz-buttons button:hover,
+#startTestBtn:hover {
+    background: #172554;
+}
+
+#resultDetails {
+    font-size: 18px;
+    line-height: 2;
+}
+/* Test Cards Design */
+
+.test-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.test-card {
+    background: #ffffff;
+    width: 220px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.test-card:hover {
+    transform: translateY(-8px);
+}
+
+.test-card h3 {
+    font-size: 22px;
+    color: #222;
+}
+
+.test-card p {
+    font-size: 18px;
+    margin: 15px 0;
+    color: #555;
+}
+
+.test-card button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.test-card button:hover {
+    background: #0056b3;
+}
+
+.test-card button:disabled {
+    background: #888;
+    cursor: not-allowed;
+}
+#timer {
+    background: #1c1c1c;
+    color: #ffffff;
+    padding: 15px;
+    margin: 15px auto;
+    width: fit-content;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#timerDisplay {
+    color: #ffcc00;
+}
